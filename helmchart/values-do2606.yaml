@@ -71,7 +71,7 @@ ingress:
     alb.ingress.kubernetes.io/ssl-redirect: '443'
     alb.ingress.kubernetes.io/certificate-arn: arn:aws:acm:ap-southeast-1:040954566426:certificate/f6e36f3a-9a5e-48fe-80d2-5940109c0590
   hosts:
-    - host: tvtien-cicd-youtube.do2606.click
+    - host: nhan-cicd-youtube.do2606.click
       paths:
         - path: /
           # pathType: ImplementationSpecific
